@@ -1,0 +1,25 @@
+# Local and generated files
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+node_modules/
+dist/
+build/
+*.log
+*.pdf
+*.sqlite3
+*.xml
+output*.html
+*.txt
+
+# Local credentials and backups
+.local-backups/
+*.xlsx
